@@ -13,8 +13,8 @@ Licensed under GNU General Public License version 3.0
 
 | **Table of Contents** |
 | --- |
-| [About](#About) |
-| [Getting Started](#Getting Started) |
+| [About](#about) |
+| [Getting Started](#getting-started) |
 | Installing the software |
 
 Download 4
@@ -91,7 +91,6 @@ Support 20
 archive files and directories to **USB** flash drives or to
 **Network Attached Storage (NAS)** drives.
 
-[[images/KeepBack-01-MainWindow.png]]
 ![Main Window](./images/KeepBack-01-MainWindow.png)
 
 
