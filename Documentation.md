@@ -70,6 +70,12 @@ __Mono__ platform is installed.
 
 With the __2.0__ release, a number of changes have taken place.  Here is a brief overview:
 
+- Configuration files can now hold information on only one archive.
+- Configuration files are now always saved in the Archive folder.
+- New main screen interface.
+- Multi-threaded.
+- Built in Log file viewer.
+
 ------------------------------------------
 
 # Upgrading from previous versions
